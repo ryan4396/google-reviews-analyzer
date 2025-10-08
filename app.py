@@ -4,7 +4,8 @@ from sklearn.ensemble import IsolationForest
 import requests
 import streamlit as st
 
-RAPIDAPI_KEY  = "245c35da67mshe29956233e8fc04p1f1e2ajsn15b9c12b1f94"
+RAPIDAPI_KEY  = st.secrets["key"]
+# This is located at https://rapidapi.com/alexanderxbx/api/maps-data/
 
 feature_labels = {
     "review_id": "Review ID",
